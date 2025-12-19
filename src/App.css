@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-container {
+  align-items: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: #3b3939;
+  justify-content: center;
+}
+
+.app-title {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.color-box-wrapper {
+  margin-top: 10px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.color-box-wrapper.large .color-box {
+  width: 200px;
+  height: 200px;
+}
